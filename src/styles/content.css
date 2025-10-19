@@ -1,0 +1,14 @@
+.cf-rater-overlay {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  z-index: 999999;
+  font-family: Arial, sans-serif;
+}
+.cf-rater-card {
+  background: rgba(0,0,0,0.75);
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  min-width: 220px;
+}
