@@ -1,5 +1,3 @@
-const K_FACTOR = 20;
-
 function getWinProbability(ratingA, ratingB) {
   return 1 / (1 + Math.pow(10, (ratingB - ratingA) / 400));
 }

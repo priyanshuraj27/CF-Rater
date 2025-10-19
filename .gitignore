@@ -1,6 +1,7 @@
 # OS files
 .DS_Store
 Thumbs.db
+desktop.ini
 
 # Editor files
 .vscode/
@@ -8,18 +9,28 @@ Thumbs.db
 *.swp
 *.swo
 *~
+*.sublime-project
+*.sublime-workspace
 
 # Logs
 *.log
+npm-debug.log*
 
 # Temporary files
 *.tmp
 *.bak
+*.cache
 
 # Node modules (if you add build tools later)
 node_modules/
 package-lock.json
+yarn.lock
 
 # Build artifacts (if you add a build step)
 dist/
 build/
+*.zip
+
+# Environment files
+.env
+.env.local

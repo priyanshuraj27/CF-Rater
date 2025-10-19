@@ -1,6 +1,16 @@
 # CF Rater
 
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Version](https://img.shields.io/badge/version-0.1.0-green.svg)
+![Chrome](https://img.shields.io/badge/chrome-compatible-brightgreen.svg)
+![Edge](https://img.shields.io/badge/edge-compatible-brightgreen.svg)
+
 A Chrome/Edge extension that shows Codeforces contest rating predictions in real-time.
+
+## Screenshot
+
+![CF Rater Demo](screenshot.png)
+*Screenshot coming soon*
 
 ## Features
 
@@ -40,10 +50,38 @@ src/
 icon16.png, icon48.png, icon128.png  # Extension icons (placeholders)
 ```
 
+## How It Works
+
+1. The extension injects a content script into Codeforces contest pages
+2. It detects your logged-in handle automatically
+3. Fetches contest standings via the Codeforces API
+4. Computes rating changes using an Elo-based algorithm
+5. Displays predictions in a floating overlay
+
+## Troubleshooting
+
+**Extension not showing overlay:**
+- Ensure you're on a Codeforces contest page (`/contest/[id]`)
+- Check that you're logged into Codeforces
+- Open browser console (F12) and check for errors
+
+**"Handle not found" message:**
+- You may not be in the top 500 participants
+- Try increasing the count in `src/content.js` (line with `fetchContestStandings`)
+
+**API errors:**
+- The Codeforces API may be rate-limited or temporarily unavailable
+- Wait a few minutes and refresh the page
+
 ## Notes
 
+- Icons are placeholder files; replace with actual PNG images before publishing.
 - Rating calculations are approximate and may not match official CF results.
 - The extension uses dynamic imports to load ES modules in the content script.
+
+## Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 

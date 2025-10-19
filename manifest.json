@@ -3,6 +3,8 @@
   "name": "CF Rater",
   "version": "0.1.0",
   "description": "Shows Codeforces contest rating estimates and rating-change predictions.",
+  "author": "CF Rater Contributors",
+  "homepage_url": "https://github.com/priyanshuraj27/CF-Rater",
   "permissions": [
     "storage",
     "activeTab",
