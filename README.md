@@ -42,7 +42,6 @@ icon16.png, icon48.png, icon128.png  # Extension icons (placeholders)
 
 ## Notes
 
-- Icons are placeholders; replace with actual PNGs before publishing.
 - Rating calculations are approximate and may not match official CF results.
 - The extension uses dynamic imports to load ES modules in the content script.
 
