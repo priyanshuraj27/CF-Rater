@@ -1,7 +1,3 @@
-self.addEventListener('install', () => {
-  console.log('CF Rater background installed');
-});
+self.addEventListener('install', () => {});
 
-self.addEventListener('activate', () => {
-  console.log('CF Rater background active');
-});
+self.addEventListener('activate', () => {});

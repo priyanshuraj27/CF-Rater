@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CF Rater Options</title>
+    <style>
+      body { font-family: Arial, sans-serif; padding: 16px; }
+      label { display:block; margin:8px 0 4px; }
+      input[type="number"] { width:80px; }
+      button { margin-top:12px; }
+    </style>
+  </head>
+  <body>
+    <h2>CF Rater Options</h2>
+    <label for="maxParticipants">Max participants to fetch</label>
+    <input id="maxParticipants" type="number" min="50" max="5000" step="50" />
+
+    <div>
+      <button id="save">Save</button>
+    </div>
+
+    <script src="src/options.js"></script>
+  </body>
+</html>

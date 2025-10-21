@@ -1,9 +1,9 @@
 {
   "manifest_version": 3,
   "name": "CF Rater",
-  "version": "0.1.0",
-  "description": "Shows Codeforces contest rating estimates and rating-change predictions.",
-  "author": "CF Rater Contributors",
+  "version": "1.0.0",
+  "description": "Predicts Codeforces contest rating changes in real-time with accurate Elo-based algorithm.",
+  "author": "Priyanshu Raj",
   "homepage_url": "https://github.com/priyanshuraj27/CF-Rater",
   "permissions": [
     "storage",
@@ -21,6 +21,10 @@
       "48": "icon48.png",
       "128": "icon128.png"
     }
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
   },
   "background": {
     "service_worker": "src/background.js"
